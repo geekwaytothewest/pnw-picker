@@ -53,6 +53,8 @@ The code reads these from the environment (it does **not** auto-load `.env`), so
 set -a; source .env; set +a
 ```
 
+The token carries no user. The backend maps this client ID to a service account through its `M2M_CLIENT_USERS` setting (`backend.m2mClients` in ruleslawyer-infra), and rejects clients that aren't listed. That account needs the attendee role at the convention to read its plays: add its email on the convention's Users page.
+
 ## Usage
 
 Running the tool launches the Gooey GUI:

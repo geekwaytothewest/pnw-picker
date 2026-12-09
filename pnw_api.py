@@ -21,7 +21,6 @@ def get_auth():
         "client_secret": client_secret,
         "audience": "https://api.ruleslawyer.geekway.com",
         "grant_type": "client_credentials",
-        "email": "mattie@mattie.lgbt",
     })
     headers = { 'content-type': "application/json" }
     conn.request("POST", "/oauth/token", payload, headers)

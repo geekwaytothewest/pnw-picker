@@ -1,4 +1,21 @@
-# PNW Picker
+# PNW Picker (legacy)
+
+> [!IMPORTANT]
+> This tool is superseded by the prize drawings built into the Rules Lawyer dashboard ([`ruleslawyer-frontend`](https://github.com/geekwaytothewest/ruleslawyer-frontend)). Use those for all new drawings. They use the `old_school` method, record the winners, and produce the same kind of labels. See [Prize drawings](https://github.com/geekwaytothewest/ruleslawyer-backend/blob/main/Documentation/ON_SITE_SETUP.md#prize-drawings) for how to run one.
+>
+> Don't use both for one collection. This tool doesn't record winners in Rules Lawyer, so the dashboard wouldn't know who had already won.
+
+The rest of this file is kept for reference.
+
+| `pnw-picker` | Dashboard |
+| ------------ | --------- |
+| `--method old_school` | The **Play and Win** drawing type |
+| `--method standard` | No equivalent |
+| `--ineligible_players_fn` | Turn off **Eligible to win prizes** on the attendee's badge |
+| `--duration_min`, `--duration_max` | Shortest and longest play |
+| Winners `.tsv` | **Download CSV** |
+| Labels `.pdf` | **Print Labels** (also Avery 6460) |
+| `.unawarded.tsv` | No file; the drawing shows how many copies have no winner |
 
 Play & Win prize picker for Geekway to the West. It pulls game copies and plays from the [`ruleslawyer-backend`](https://github.com/geekwaytothewest/ruleslawyer-backend) library API, filters down to eligible plays, randomly selects winners for each awardable game copy, and produces winner lists and printable labels.
 
